@@ -2,8 +2,8 @@ class Promptsill < Formula
   desc "Status line for Claude Code and a live terminal panel for Codex"
   homepage "https://github.com/kopylovis/promptsill"
   url "https://github.com/kopylovis/promptsill.git",
-      tag:      "v0.11.1",
-      revision: "0c8b6bde0c55ae32fec47e9b1f49bc15d90dfacd"
+      tag:      "v0.12.0",
+      revision: "30724671fd80c132dd1da03288449301a80ebdb7"
   license "MIT"
   head "https://github.com/kopylovis/promptsill.git", branch: "main"
 
