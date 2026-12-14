@@ -2,11 +2,11 @@ class Mnrh < Formula
   desc "Personal macOS utilities for development machines and Claude Code"
   homepage "https://github.com/kopylovis/mnrh-utils"
   url "https://github.com/kopylovis/mnrh-utils.git",
-      tag:      "v1.34.0",
-      revision: "00f483bc2d3970d53c984622fb0e8205ff8a4c61"
+      tag:      "v1.35.0",
+      revision: "8d57cafd14832c250fb9828983b83e005c269cdb"
   head "https://github.com/kopylovis/mnrh-utils.git", branch: "master"
 
-  depends_on "kopylovis/tap/agentmeister" # mnrh claude, todo, shot, deps
+  depends_on "kopylovis/tap/agentmeister" # mnrh agentmeister, todo, shot
   depends_on "kopylovis/tap/promptsill"
   depends_on :macos
 
