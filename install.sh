@@ -94,10 +94,4 @@ fi
 MNRH="$(brew --prefix)/bin/mnrh"
 echo "ok: mnrh $("$MNRH" --version)"
 
-step "Настройка mnrh"
-MNRH_NO_MENU=1 "$MNRH" init || echo "Пропущено. Настроить позже: mnrh init setup"
-if command -v claude >/dev/null 2>&1; then
-  echo "Если подключили Claude Code — перезапустите его один раз вручную."
-fi
-
 printf '\n\033[32mГотово.\033[0m Обновление: brew upgrade mnrh\n'
