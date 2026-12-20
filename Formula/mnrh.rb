@@ -1,13 +1,11 @@
 class Mnrh < Formula
-  desc "Personal macOS utilities for development machines and Claude Code"
+  desc "Personal macOS utilities for development machines"
   homepage "https://github.com/kopylovis/mnrh-utils"
   url "https://github.com/kopylovis/mnrh-utils.git",
-      tag:      "v1.35.0",
-      revision: "8d57cafd14832c250fb9828983b83e005c269cdb"
+      tag:      "v2.0.0",
+      revision: "f83070042b6bf2a12ad24f679eb82bd24f4ffbfe"
   head "https://github.com/kopylovis/mnrh-utils.git", branch: "master"
 
-  depends_on "kopylovis/tap/agentmeister" # mnrh agentmeister, todo, shot
-  depends_on "kopylovis/tap/promptsill"
   depends_on :macos
 
   def install
@@ -15,14 +13,9 @@ class Mnrh < Formula
     bin.install_symlink libexec/"bin/mnrh"
   end
 
-  def caveats
-    <<~EOS
-      To set up agentmeister for Claude Code, run:
-        agentmeister setup
-    EOS
-  end
-
   test do
     assert_equal version.to_s, shell_output("#{bin}/mnrh --version").strip
+    assert_match "mnrh disk audit", shell_output("#{bin}/mnrh disk --help")
+    assert_match "mnrh ram audit", shell_output("#{bin}/mnrh ram --help")
   end
 end

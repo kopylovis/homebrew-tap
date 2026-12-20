@@ -1,6 +1,6 @@
 # kopylovis/tap
 
-Одной командой — Homebrew, mnrh и подключение к Claude Code:
+Установка Homebrew и mnrh одной командой
 
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/kopylovis/homebrew-tap/main/install.sh)
@@ -12,7 +12,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/kopylovis/homebrew-tap/main/
 
 ```bash
 brew install kopylovis/tap/mnrh
-mnrh init
+mnrh
 ```
 
 Обновление: `brew upgrade mnrh`.
