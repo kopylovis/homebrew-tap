@@ -2,8 +2,8 @@ class Agentmeister < Formula
   desc "Project picker, session tools and per-session proxy for Claude Code and Codex"
   homepage "https://github.com/kopylovis/agentmeister"
   url "https://github.com/kopylovis/agentmeister.git",
-      tag:      "v1.83.1",
-      revision: "a7711e954f0c9f40c12e4171c21000a7716472e7"
+      tag:      "v1.84.0",
+      revision: "f8eedb88ff1a3aeaf8b01cca2916f31edec46f7f"
   head "https://github.com/kopylovis/agentmeister.git", branch: "main"
 
   depends_on :macos
