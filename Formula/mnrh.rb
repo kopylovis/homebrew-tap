@@ -2,8 +2,8 @@ class Mnrh < Formula
   desc "Personal macOS utilities for development machines"
   homepage "https://github.com/kopylovis/mnrh-utils"
   url "https://github.com/kopylovis/mnrh-utils.git",
-      tag:      "v2.2.0",
-      revision: "3b3640ea4df03564f629ec0cf722da8f2b827009"
+      tag:      "v2.3.0",
+      revision: "2455068539899eec1ad28b1699ed4f89b5c9e119"
   head "https://github.com/kopylovis/mnrh-utils.git", branch: "master"
 
   depends_on :macos
